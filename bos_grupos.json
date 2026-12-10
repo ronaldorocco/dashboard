@@ -1,23 +1,23 @@
 {
-  "gerado_em": "10/12/2026 16:04",
-  "total_bos": 1263,
+  "gerado_em": "10/12/2026 17:18",
+  "total_bos": 1272,
   "total_grupos": 60,
-  "total_vinculados": 433,
+  "total_vinculados": 435,
   "bairros_freq": {
-    "Centro": 301,
-    "CENTRO": 291,
+    "Centro": 305,
+    "CENTRO": 292,
     "NOVA ESPERANÇA": 92,
-    "MUNICÍPIOS": 72,
-    "ESTADOS": 70,
-    "Estados": 43,
+    "MUNICÍPIOS": 73,
+    "ESTADOS": 71,
+    "Estados": 44,
     "Vila Real": 40,
     "NAÇÕES": 34
   },
   "turnos_freq": {
-    "Manhã": 247,
-    "Noite": 346,
-    "Tarde": 356,
-    "Madrugada": 310,
+    "Manhã": 249,
+    "Noite": 347,
+    "Tarde": 359,
+    "Madrugada": 313,
     "Não informado": 4
   },
   "grupos": [
@@ -101,35 +101,35 @@
         "31/08/2026"
       ],
       "bairros": [
-        "VILA REAL",
-        "PIONEIROS",
-        "Barra",
-        "Nações",
-        "Dos Estados",
-        "Pioneiros",
-        "Vila Real",
-        "NAÇÕES",
-        "Da Barra",
-        "MUNICÍPIOS",
-        "CENTRO",
-        "ESTADOS",
         "Centro",
-        "Das Nações"
+        "NAÇÕES",
+        "Barra",
+        "PIONEIROS",
+        "Nações",
+        "Das Nações",
+        "ESTADOS",
+        "Vila Real",
+        "Pioneiros",
+        "Dos Estados",
+        "CENTRO",
+        "Da Barra",
+        "VILA REAL",
+        "MUNICÍPIOS"
       ],
       "objetos": [
-        "Televisor",
-        "Dinheiro",
-        "Smartphone/Telefone celular",
+        "Outra ferramenta",
+        "Outro bem/objeto",
+        "Chip de celular",
         "Motor de veículo",
-        "Outro aparelho eletroeletrônico"
+        "Patinete"
       ],
       "mo_tags": [
-        "golpe/estelionato",
+        "celular furtado/roubado",
+        "furto de bolsa",
         "solicitou PIX",
+        "capacete (não identificado)",
         "arrombamento",
-        "furto de mochila",
-        "bicicleta furtada",
-        "celular furtado/roubado"
+        "veículo estacionado"
       ],
       "crimes": [
         {
@@ -445,7 +445,7 @@
           "razoes": [
             "crime: Furto",
             "fuga: bicicleta",
-            "MO: bicicleta furtada, arrombamento",
+            "MO: arrombamento, bicicleta furtada",
             "objeto: Bicicleta"
           ]
         },
@@ -767,7 +767,7 @@
           "razoes": [
             "crime: Furto",
             "fuga: bicicleta",
-            "MO: bicicleta furtada, arrombamento",
+            "MO: arrombamento, bicicleta furtada",
             "objeto: Bicicleta"
           ]
         },
@@ -838,7 +838,7 @@
             "crime: Furto",
             "1 suspeito(s)",
             "fuga: bicicleta",
-            "MO: bicicleta furtada, arrombamento"
+            "MO: arrombamento, bicicleta furtada"
           ]
         },
         {
@@ -879,7 +879,7 @@
           "razoes": [
             "crime: Furto",
             "fuga: bicicleta",
-            "MO: bicicleta furtada, arrombamento",
+            "MO: arrombamento, bicicleta furtada",
             "objeto: Bicicleta"
           ]
         },
@@ -894,7 +894,7 @@
             "crime: Furto",
             "1 suspeito(s)",
             "fuga: bicicleta",
-            "MO: bicicleta furtada, arrombamento"
+            "MO: arrombamento, bicicleta furtada"
           ]
         },
         {
@@ -1342,7 +1342,7 @@
             "crime: Furto",
             "1 suspeito(s)",
             "fuga: bicicleta",
-            "MO: bicicleta furtada, arrombamento"
+            "MO: arrombamento, bicicleta furtada"
           ]
         },
         {
@@ -1652,37 +1652,37 @@
         "31/05/2026"
       ],
       "bairros": [
-        "NOVA ESPERANÇA",
-        "Das Nações",
-        "Da Praia dos Amores",
-        "Dos Estados",
-        "Ariribá",
-        "Vila Real",
-        "MUNICÍPIOS",
-        "CENTRO",
-        "Nova Esperança",
-        "SÃO JUDAS TADEU",
-        "ESTADOS",
-        "Estados",
-        "Região das Praias",
         "Centro",
+        "NOVA ESPERANÇA",
+        "Nova Esperança",
+        "Ariribá",
+        "Dos Municípios",
+        "Vila Real",
+        "ESTADOS",
+        "Das Nações",
+        "SÃO JUDAS TADEU",
+        "Da Praia dos Amores",
+        "Estados",
+        "CENTRO",
+        "Dos Estados",
+        "Região das Praias",
         "Municípios",
-        "Dos Municípios"
+        "MUNICÍPIOS"
       ],
       "objetos": [
-        "Relógio",
-        "Cartão de crédito/débito",
+        "Outro bem/objeto",
         "Patinete",
-        "Fio/Fiação elétrica",
-        "Smartphone/Telefone celular"
+        "Outro aparelho eletroeletrônico",
+        "Placa de veículo",
+        "Outra joia/bijuteria"
       ],
       "mo_tags": [
-        "solicitou PIX",
-        "furto de mochila",
-        "bicicleta furtada",
         "celular furtado/roubado",
+        "furto de bolsa",
+        "solicitou PIX",
         "veículo estacionado",
-        "furto de bolsa"
+        "notebook furtado/roubado",
+        "carteira furtada/roubada"
       ],
       "crimes": [
         {
@@ -2395,34 +2395,34 @@
         "28/06/2026"
       ],
       "bairros": [
+        "Centro",
         "NOVA ESPERANÇA",
-        "Da Barra",
-        "Dos Estados",
-        "Barra",
-        "Pioneiros",
-        "Nações",
-        "Vila Real",
         "Nova Esperança",
+        "Barra",
+        "Nações",
+        "Dos Municípios",
+        "Pioneiros",
+        "Das Nações",
+        "Dos Estados",
+        "Da Barra",
         "CENTRO",
         "VILA REAL",
-        "Centro",
-        "Dos Municípios",
-        "Das Nações"
+        "Vila Real"
       ],
       "objetos": [
+        "Outro bem/objeto",
+        "Calçado",
         "Televisor",
         "Dinheiro",
-        "Placa de veículo",
-        "Outro bem/objeto",
-        "Calçado"
+        "Placa de veículo"
       ],
       "mo_tags": [
+        "celular furtado/roubado",
         "solicitou PIX",
         "encapuzado",
-        "furto de mochila",
-        "bicicleta furtada",
         "veículo estacionado",
-        "celular furtado/roubado"
+        "bicicleta furtada",
+        "furto de mochila"
       ],
       "crimes": [
         {
@@ -3194,29 +3194,29 @@
         "31/05/2026"
       ],
       "bairros": [
-        "NOVA ESPERANÇA",
-        "Dos Estados",
-        "Nações",
-        "Vila Real",
-        "Municípios",
-        "Nova Esperança",
-        "SÃO JUDAS TADEU",
         "Centro",
-        "Dos Municípios"
+        "NOVA ESPERANÇA",
+        "Nova Esperança",
+        "Nações",
+        "Dos Municípios",
+        "SÃO JUDAS TADEU",
+        "Dos Estados",
+        "Municípios",
+        "Vila Real"
       ],
       "objetos": [
-        "Dinheiro",
-        "Smartphone/Telefone celular",
-        "Relógio",
+        "Outro bem/objeto",
+        "Óculos",
         "Outro aparelho eletroeletrônico",
-        "Outro bem/objeto"
+        "Relógio",
+        "Carteira de Documentos"
       ],
       "mo_tags": [
-        "golpe/estelionato",
+        "celular furtado/roubado",
+        "furto de bolsa",
         "solicitou PIX",
-        "furto de mochila",
+        "capacete (não identificado)",
         "expressão 'perdeu'",
-        "bicicleta furtada",
         "anúncio verbal"
       ],
       "crimes": [
@@ -3555,15 +3555,15 @@
       "objetos": [
         "Smartphone/Telefone celular",
         "Outra ferramenta",
-        "Carteira de Documentos",
-        "Outro bem/objeto"
+        "Outro bem/objeto",
+        "Carteira de Documentos"
       ],
       "mo_tags": [
-        "golpe/estelionato",
-        "furto de mochila",
-        "quebra de vidro",
         "celular furtado/roubado",
-        "carteira furtada/roubada"
+        "quebra de vidro",
+        "carteira furtada/roubada",
+        "golpe/estelionato",
+        "furto de mochila"
       ],
       "crimes": [
         {
@@ -3814,26 +3814,26 @@
       ],
       "bairros": [
         "NOVA ESPERANÇA",
-        "Nações",
         "PIONEIROS",
-        "ARIRIBÁ",
-        "MUNICÍPIOS",
-        "CENTRO",
+        "Nações",
         "ESTADOS",
-        "Região das Praias"
+        "ARIRIBÁ",
+        "CENTRO",
+        "Região das Praias",
+        "MUNICÍPIOS"
       ],
       "objetos": [
-        "Dinheiro",
-        "Energia elétrica",
-        "Smartphone/Telefone celular",
         "Outra ferramenta",
+        "Outro bem/objeto",
+        "Carteira de Documentos",
+        "Energia elétrica",
         "Outro aparelho eletroeletrônico"
       ],
       "mo_tags": [
         "furto de bolsa",
-        "furto de mochila",
         "celular furtado/roubado",
-        "notebook furtado/roubado"
+        "notebook furtado/roubado",
+        "furto de mochila"
       ],
       "crimes": [
         {
@@ -4069,24 +4069,24 @@
         "27/06/2026"
       ],
       "bairros": [
-        "Dos Pioneiros",
         "Centro",
+        "Dos Pioneiros",
         "CENTRO"
       ],
       "objetos": [
-        "Dinheiro",
-        "Smartphone/Telefone celular",
         "Computador",
-        "Chave",
+        "Carteira de Documentos",
+        "Cartão de crédito/débito",
+        "Smartphone/Telefone celular",
         "Bolsa"
       ],
       "mo_tags": [
-        "furto de mochila",
-        "bicicleta furtada",
         "celular furtado/roubado",
         "furto de bolsa",
         "notebook furtado/roubado",
-        "carteira furtada/roubada"
+        "carteira furtada/roubada",
+        "bicicleta furtada",
+        "furto de mochila"
       ],
       "crimes": [
         {
@@ -4109,7 +4109,7 @@
             "crime: Furto",
             "1 suspeito(s)",
             "MO: carteira furtada/roubada",
-            "objeto: Dinheiro, Cartão de crédito/débito"
+            "objeto: Carteira de Documentos, Cartão de crédito/débito"
           ]
         },
         {
@@ -4136,7 +4136,7 @@
           "razoes": [
             "crime: Furto",
             "1 suspeito(s)",
-            "MO: furto de bolsa, celular furtado/roubado"
+            "MO: celular furtado/roubado, furto de bolsa"
           ]
         },
         {
@@ -4149,7 +4149,7 @@
           "razoes": [
             "crime: Furto",
             "1 suspeito(s)",
-            "MO: furto de bolsa, celular furtado/roubado, carteira furtada/roubada",
+            "MO: carteira furtada/roubada, celular furtado/roubado, furto de bolsa",
             "bairro: Centro"
           ]
         },
@@ -4163,7 +4163,7 @@
           "razoes": [
             "crime: Furto",
             "1 suspeito(s)",
-            "MO: celular furtado/roubado, carteira furtada/roubada"
+            "MO: carteira furtada/roubada, celular furtado/roubado"
           ]
         },
         {
@@ -4204,7 +4204,7 @@
           "razoes": [
             "crime: Furto",
             "1 suspeito(s)",
-            "MO: furto de bolsa, celular furtado/roubado",
+            "MO: celular furtado/roubado, furto de bolsa",
             "bairro: Centro"
           ]
         },
@@ -4243,12 +4243,12 @@
         "28/08/2026"
       ],
       "bairros": [
-        "ILHOTA",
-        "Ilhota",
         "Ariribá",
-        "CENTRO",
+        "Dos Municípios",
         "ESTADOS",
-        "Dos Municípios"
+        "Ilhota",
+        "ILHOTA",
+        "CENTRO"
       ],
       "objetos": [
         "Smartphone/Telefone celular"
@@ -4399,21 +4399,21 @@
       ],
       "bairros": [
         "Centro",
-        "Cartão Nacional de Saúde",
+        "CENTRO",
         "Municípios",
-        "CENTRO"
+        "Cartão Nacional de Saúde"
       ],
       "objetos": [
-        "Chip de celular",
         "Smartphone/Telefone celular",
+        "Chip de celular",
         "Botijão de gás",
         "Bicicleta"
       ],
       "mo_tags": [
-        "bicicleta furtada",
-        "furto de mochila",
         "celular furtado/roubado",
-        "furto de bolsa"
+        "furto de bolsa",
+        "bicicleta furtada",
+        "furto de mochila"
       ],
       "crimes": [
         {
@@ -4435,7 +4435,7 @@
           "razoes": [
             "crime: Furto",
             "fuga: bicicleta",
-            "MO: bicicleta furtada, celular furtado/roubado",
+            "MO: celular furtado/roubado, bicicleta furtada",
             "objeto: Smartphone/Telefone celular"
           ]
         },
@@ -4449,7 +4449,7 @@
           "razoes": [
             "crime: Furto",
             "fuga: bicicleta",
-            "MO: bicicleta furtada, celular furtado/roubado",
+            "MO: celular furtado/roubado, bicicleta furtada",
             "objeto: Smartphone/Telefone celular"
           ]
         },
@@ -4463,7 +4463,7 @@
           "razoes": [
             "crime: Furto",
             "fuga: bicicleta",
-            "MO: bicicleta furtada, celular furtado/roubado",
+            "MO: celular furtado/roubado, bicicleta furtada",
             "objeto: Smartphone/Telefone celular"
           ]
         },
@@ -4477,7 +4477,7 @@
           "razoes": [
             "crime: Furto",
             "fuga: bicicleta",
-            "MO: bicicleta furtada, celular furtado/roubado",
+            "MO: celular furtado/roubado, bicicleta furtada",
             "objeto: Smartphone/Telefone celular"
           ]
         },
@@ -4491,7 +4491,7 @@
           "razoes": [
             "crime: Furto",
             "fuga: bicicleta",
-            "MO: bicicleta furtada, celular furtado/roubado",
+            "MO: celular furtado/roubado, bicicleta furtada",
             "objeto: Smartphone/Telefone celular"
           ]
         },
@@ -4505,7 +4505,7 @@
           "razoes": [
             "crime: Furto",
             "fuga: bicicleta",
-            "MO: bicicleta furtada, celular furtado/roubado",
+            "MO: celular furtado/roubado, bicicleta furtada",
             "objeto: Smartphone/Telefone celular"
           ]
         },
@@ -4771,6 +4771,127 @@
     },
     {
       "id": 13,
+      "n": 7,
+      "risco": "CRÍTICO",
+      "tipo_ref": "Furto",
+      "n_suspeitos": 0,
+      "armado": false,
+      "veiculo": "bicicleta",
+      "datas": [
+        "08/06/2026",
+        "11/06/2026",
+        "12/10/2026",
+        "14/06/2026",
+        "17/09/2026",
+        "29/07/2026"
+      ],
+      "bairros": [
+        "MUNICÍPIOS"
+      ],
+      "objetos": [
+        "Bicicleta"
+      ],
+      "mo_tags": [
+        "bicicleta furtada"
+      ],
+      "crimes": [
+        {
+          "numero": "BO-00600.2026.0034395",
+          "data": "29/07/2026",
+          "hora": "14:30",
+          "turno": "Tarde",
+          "local": "RUA CORUPÁ, 91 - MUNICÍPIOS",
+          "tipo": "Furto",
+          "razoes": []
+        },
+        {
+          "numero": "BO-00600.2026.0026795",
+          "data": "08/06/2026",
+          "hora": "06:00",
+          "turno": "Manhã",
+          "local": "RUA CANELINHA, 642 - MUNICÍPIOS",
+          "tipo": "Furto",
+          "razoes": [
+            "crime: Furto",
+            "fuga: bicicleta",
+            "MO: bicicleta furtada",
+            "bairro: MUNICÍPIOS"
+          ]
+        },
+        {
+          "numero": "BO-00600.2026.0029954",
+          "data": "11/06/2026",
+          "hora": "12:00",
+          "turno": "Tarde",
+          "local": "AVENIDA 5ª AVENIDA, 1285 - MUNICÍPIOS",
+          "tipo": "Furto",
+          "razoes": [
+            "crime: Furto",
+            "fuga: bicicleta",
+            "MO: bicicleta furtada",
+            "bairro: MUNICÍPIOS"
+          ]
+        },
+        {
+          "numero": "BO-00600.2026.0029959",
+          "data": "11/06/2026",
+          "hora": "12:00",
+          "turno": "Tarde",
+          "local": "AVENIDA 5ª AVENIDA, 1285 - MUNICÍPIOS",
+          "tipo": "Furto",
+          "razoes": [
+            "crime: Furto",
+            "fuga: bicicleta",
+            "MO: bicicleta furtada",
+            "bairro: MUNICÍPIOS"
+          ]
+        },
+        {
+          "numero": "BO-00600.2026.0027612",
+          "data": "14/06/2026",
+          "hora": "00:51",
+          "turno": "Madrugada",
+          "local": "RUA CAÇADOR, 75 - MUNICÍPIOS",
+          "tipo": "Furto",
+          "razoes": [
+            "crime: Furto",
+            "fuga: bicicleta",
+            "MO: bicicleta furtada",
+            "bairro: MUNICÍPIOS"
+          ]
+        },
+        {
+          "numero": "BO-00600.2026.0044761",
+          "data": "12/10/2026",
+          "hora": "16:00",
+          "turno": "Tarde",
+          "local": "RUA CORUPÁ, 2222 - MUNICÍPIOS",
+          "tipo": "Furto",
+          "razoes": [
+            "crime: Furto",
+            "fuga: bicicleta",
+            "MO: bicicleta furtada",
+            "bairro: MUNICÍPIOS"
+          ]
+        },
+        {
+          "numero": "BO-00600.2026.0041679",
+          "data": "17/09/2026",
+          "hora": "02:00",
+          "turno": "Madrugada",
+          "local": "RUA ARARANGUÁ, 564 - MUNICÍPIOS",
+          "tipo": "Furto",
+          "razoes": [
+            "crime: Furto",
+            "fuga: bicicleta",
+            "MO: bicicleta furtada",
+            "bairro: MUNICÍPIOS"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 14,
       "n": 6,
       "risco": "CRÍTICO",
       "tipo_ref": "Furto",
@@ -4873,112 +4994,6 @@
             "1 suspeito(s)",
             "bairro: NOVA ESPERANÇA",
             "objeto: Bebida alcoólica"
-          ]
-        }
-      ]
-    },
-    {
-      "id": 14,
-      "n": 6,
-      "risco": "CRÍTICO",
-      "tipo_ref": "Furto",
-      "n_suspeitos": 0,
-      "armado": false,
-      "veiculo": "bicicleta",
-      "datas": [
-        "08/06/2026",
-        "11/06/2026",
-        "14/06/2026",
-        "17/09/2026",
-        "29/07/2026"
-      ],
-      "bairros": [
-        "MUNICÍPIOS"
-      ],
-      "objetos": [
-        "Bicicleta"
-      ],
-      "mo_tags": [
-        "bicicleta furtada"
-      ],
-      "crimes": [
-        {
-          "numero": "BO-00600.2026.0034395",
-          "data": "29/07/2026",
-          "hora": "14:30",
-          "turno": "Tarde",
-          "local": "RUA CORUPÁ, 91 - MUNICÍPIOS",
-          "tipo": "Furto",
-          "razoes": []
-        },
-        {
-          "numero": "BO-00600.2026.0026795",
-          "data": "08/06/2026",
-          "hora": "06:00",
-          "turno": "Manhã",
-          "local": "RUA CANELINHA, 642 - MUNICÍPIOS",
-          "tipo": "Furto",
-          "razoes": [
-            "crime: Furto",
-            "fuga: bicicleta",
-            "MO: bicicleta furtada",
-            "bairro: MUNICÍPIOS"
-          ]
-        },
-        {
-          "numero": "BO-00600.2026.0029954",
-          "data": "11/06/2026",
-          "hora": "12:00",
-          "turno": "Tarde",
-          "local": "AVENIDA 5ª AVENIDA, 1285 - MUNICÍPIOS",
-          "tipo": "Furto",
-          "razoes": [
-            "crime: Furto",
-            "fuga: bicicleta",
-            "MO: bicicleta furtada",
-            "bairro: MUNICÍPIOS"
-          ]
-        },
-        {
-          "numero": "BO-00600.2026.0029959",
-          "data": "11/06/2026",
-          "hora": "12:00",
-          "turno": "Tarde",
-          "local": "AVENIDA 5ª AVENIDA, 1285 - MUNICÍPIOS",
-          "tipo": "Furto",
-          "razoes": [
-            "crime: Furto",
-            "fuga: bicicleta",
-            "MO: bicicleta furtada",
-            "bairro: MUNICÍPIOS"
-          ]
-        },
-        {
-          "numero": "BO-00600.2026.0027612",
-          "data": "14/06/2026",
-          "hora": "00:51",
-          "turno": "Madrugada",
-          "local": "RUA CAÇADOR, 75 - MUNICÍPIOS",
-          "tipo": "Furto",
-          "razoes": [
-            "crime: Furto",
-            "fuga: bicicleta",
-            "MO: bicicleta furtada",
-            "bairro: MUNICÍPIOS"
-          ]
-        },
-        {
-          "numero": "BO-00600.2026.0041679",
-          "data": "17/09/2026",
-          "hora": "02:00",
-          "turno": "Madrugada",
-          "local": "RUA ARARANGUÁ, 564 - MUNICÍPIOS",
-          "tipo": "Furto",
-          "razoes": [
-            "crime: Furto",
-            "fuga: bicicleta",
-            "MO: bicicleta furtada",
-            "bairro: MUNICÍPIOS"
           ]
         }
       ]
@@ -5188,8 +5203,8 @@
         "Outro bem/objeto"
       ],
       "mo_tags": [
-        "furto de mochila",
-        "arrombamento"
+        "arrombamento",
+        "furto de mochila"
       ],
       "crimes": [
         {
@@ -5414,22 +5429,22 @@
         "27/07/2026"
       ],
       "bairros": [
-        "Centro",
         "Ariribá",
-        "Das Nações"
+        "Das Nações",
+        "Centro"
       ],
       "objetos": [
-        "Dinheiro",
-        "Videogame",
-        "Relógio",
+        "Outro bem/objeto",
         "Computador",
-        "Outro bem/objeto"
+        "Anel",
+        "Relógio",
+        "Videogame"
       ],
       "mo_tags": [
-        "vítima dormia",
         "notebook furtado/roubado",
+        "joias furtadas",
         "furto de mochila",
-        "joias furtadas"
+        "vítima dormia"
       ],
       "crimes": [
         {
@@ -5506,8 +5521,8 @@
         "Outro bem/objeto"
       ],
       "mo_tags": [
-        "furto de bolsa",
-        "celular furtado/roubado"
+        "celular furtado/roubado",
+        "furto de bolsa"
       ],
       "crimes": [
         {
@@ -5581,10 +5596,10 @@
         "NOVA ESPERANÇA"
       ],
       "objetos": [
+        "Outro bem/objeto",
         "Bolsa",
         "Cigarro",
-        "Roupa",
-        "Outro bem/objeto"
+        "Roupa"
       ],
       "mo_tags": [],
       "crimes": [
@@ -5832,6 +5847,69 @@
       "id": 26,
       "n": 3,
       "risco": "ALTO",
+      "tipo_ref": "Roubo",
+      "n_suspeitos": 1,
+      "armado": false,
+      "veiculo": "bicicleta",
+      "datas": [
+        "05/06/2026",
+        "12/10/2026",
+        "15/07/2026"
+      ],
+      "bairros": [
+        "Centro"
+      ],
+      "objetos": [
+        "Smartphone/Telefone celular"
+      ],
+      "mo_tags": [
+        "celular furtado/roubado",
+        "bicicleta furtada"
+      ],
+      "crimes": [
+        {
+          "numero": "BO-00029.2026.0003154",
+          "data": "15/07/2026",
+          "hora": "11:30",
+          "turno": "Manhã",
+          "local": "Avenida Santa Catarina, - Centro",
+          "tipo": "Roubo",
+          "razoes": []
+        },
+        {
+          "numero": "BOCOP-02317.2026.0002531",
+          "data": "05/06/2026",
+          "hora": "07:15",
+          "turno": "Manhã",
+          "local": "Avenida Brasil, 2334 - Centro",
+          "tipo": "Roubo",
+          "razoes": [
+            "crime: Roubo",
+            "fuga: bicicleta",
+            "MO: bicicleta furtada",
+            "bairro: Centro"
+          ]
+        },
+        {
+          "numero": "BOCOP-02317.2026.0004131",
+          "data": "12/10/2026",
+          "hora": "00:20",
+          "turno": "Madrugada",
+          "local": "Rua 2700, S/N - Centro",
+          "tipo": "Roubo",
+          "razoes": [
+            "crime: Roubo",
+            "fuga: bicicleta",
+            "MO: bicicleta furtada",
+            "bairro: Centro"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 27,
+      "n": 3,
+      "risco": "ALTO",
       "tipo_ref": "Furto",
       "n_suspeitos": 0,
       "armado": false,
@@ -5849,8 +5927,8 @@
         "Placa de veículo"
       ],
       "mo_tags": [
-        "celular furtado/roubado",
-        "carteira furtada/roubada"
+        "carteira furtada/roubada",
+        "celular furtado/roubado"
       ],
       "crimes": [
         {
@@ -5893,7 +5971,7 @@
       ]
     },
     {
-      "id": 27,
+      "id": 28,
       "n": 3,
       "risco": "ALTO",
       "tipo_ref": "Furto",
@@ -5956,7 +6034,7 @@
       ]
     },
     {
-      "id": 28,
+      "id": 29,
       "n": 3,
       "risco": "ALTO",
       "tipo_ref": "Furto",
@@ -5975,8 +6053,8 @@
         "Smartphone/Telefone celular"
       ],
       "mo_tags": [
-        "furto de bolsa",
-        "celular furtado/roubado"
+        "celular furtado/roubado",
+        "furto de bolsa"
       ],
       "crimes": [
         {
@@ -6019,7 +6097,7 @@
       ]
     },
     {
-      "id": 29,
+      "id": 30,
       "n": 3,
       "risco": "ALTO",
       "tipo_ref": "Furto",
@@ -6079,7 +6157,7 @@
       ]
     },
     {
-      "id": 30,
+      "id": 31,
       "n": 3,
       "risco": "ALTO",
       "tipo_ref": "Roubo",
@@ -6097,13 +6175,13 @@
         "Municípios"
       ],
       "objetos": [
-        "Bolsa",
-        "Smartphone/Telefone celular"
+        "Smartphone/Telefone celular",
+        "Bolsa"
       ],
       "mo_tags": [
+        "celular furtado/roubado",
         "bicicleta furtada",
-        "furto de mochila",
-        "celular furtado/roubado"
+        "furto de mochila"
       ],
       "crimes": [
         {
@@ -6146,7 +6224,7 @@
       ]
     },
     {
-      "id": 31,
+      "id": 32,
       "n": 3,
       "risco": "ALTO",
       "tipo_ref": "Furto",
@@ -6208,7 +6286,7 @@
       ]
     },
     {
-      "id": 32,
+      "id": 33,
       "n": 3,
       "risco": "ALTO",
       "tipo_ref": "Furto",
@@ -6268,7 +6346,7 @@
       ]
     },
     {
-      "id": 33,
+      "id": 34,
       "n": 2,
       "risco": "MÉDIO",
       "tipo_ref": "Furto",
@@ -6315,7 +6393,7 @@
       ]
     },
     {
-      "id": 34,
+      "id": 35,
       "n": 2,
       "risco": "MÉDIO",
       "tipo_ref": "Furto",
@@ -6362,7 +6440,7 @@
       ]
     },
     {
-      "id": 35,
+      "id": 36,
       "n": 2,
       "risco": "MÉDIO",
       "tipo_ref": "Denúncia de crime ou contravenção",
@@ -6380,8 +6458,8 @@
         "Outro bem/objeto"
       ],
       "mo_tags": [
-        "furto de mochila",
-        "expressão 'perdeu'"
+        "expressão 'perdeu'",
+        "furto de mochila"
       ],
       "crimes": [
         {
@@ -6410,7 +6488,7 @@
       ]
     },
     {
-      "id": 36,
+      "id": 37,
       "n": 2,
       "risco": "MÉDIO",
       "tipo_ref": "Furto",
@@ -6458,7 +6536,7 @@
       ]
     },
     {
-      "id": 37,
+      "id": 38,
       "n": 2,
       "risco": "MÉDIO",
       "tipo_ref": "Estelionato",
@@ -6504,7 +6582,7 @@
       ]
     },
     {
-      "id": 38,
+      "id": 39,
       "n": 2,
       "risco": "MÉDIO",
       "tipo_ref": "Furto",
@@ -6522,9 +6600,9 @@
         "Outro bem/objeto"
       ],
       "mo_tags": [
+        "celular furtado/roubado",
         "veículo estacionado",
-        "furto de mochila",
-        "celular furtado/roubado"
+        "furto de mochila"
       ],
       "crimes": [
         {
@@ -6553,7 +6631,7 @@
       ]
     },
     {
-      "id": 39,
+      "id": 40,
       "n": 2,
       "risco": "MÉDIO",
       "tipo_ref": "Furto",
@@ -6565,8 +6643,8 @@
         "24/06/2026"
       ],
       "bairros": [
-        "ESTADOS",
-        "Centro"
+        "Centro",
+        "ESTADOS"
       ],
       "objetos": [
         "Outro bem/objeto"
@@ -6600,53 +6678,6 @@
       ]
     },
     {
-      "id": 40,
-      "n": 2,
-      "risco": "MÉDIO",
-      "tipo_ref": "Roubo",
-      "n_suspeitos": 1,
-      "armado": false,
-      "veiculo": "bicicleta",
-      "datas": [
-        "05/06/2026",
-        "15/07/2026"
-      ],
-      "bairros": [
-        "Centro"
-      ],
-      "objetos": [
-        "Smartphone/Telefone celular"
-      ],
-      "mo_tags": [
-        "bicicleta furtada"
-      ],
-      "crimes": [
-        {
-          "numero": "BO-00029.2026.0003154",
-          "data": "15/07/2026",
-          "hora": "11:30",
-          "turno": "Manhã",
-          "local": "Avenida Santa Catarina, - Centro",
-          "tipo": "Roubo",
-          "razoes": []
-        },
-        {
-          "numero": "BOCOP-02317.2026.0002531",
-          "data": "05/06/2026",
-          "hora": "07:15",
-          "turno": "Manhã",
-          "local": "Avenida Brasil, 2334 - Centro",
-          "tipo": "Roubo",
-          "razoes": [
-            "crime: Roubo",
-            "fuga: bicicleta",
-            "MO: bicicleta furtada",
-            "bairro: Centro"
-          ]
-        }
-      ]
-    },
-    {
       "id": 41,
       "n": 2,
       "risco": "MÉDIO",
@@ -6663,13 +6694,13 @@
         "PRAIA DO ESTALEIRO"
       ],
       "objetos": [
-        "Notebook",
-        "Outro bem/objeto"
+        "Outro bem/objeto",
+        "Notebook"
       ],
       "mo_tags": [
+        "notebook furtado/roubado",
         "furto de mochila",
-        "veículo estacionado",
-        "notebook furtado/roubado"
+        "veículo estacionado"
       ],
       "crimes": [
         {
@@ -6691,7 +6722,7 @@
           "razoes": [
             "crime: Furto",
             "fuga: carro",
-            "MO: furto de mochila, veículo estacionado",
+            "MO: veículo estacionado, furto de mochila",
             "objeto: Outro bem/objeto"
           ]
         }
@@ -6764,13 +6795,13 @@
       ],
       "objetos": [
         "Televisor",
-        "Notebook",
-        "Outro bem/objeto"
+        "Outro bem/objeto",
+        "Notebook"
       ],
       "mo_tags": [
+        "notebook furtado/roubado",
         "furto de mochila",
-        "veículo estacionado",
-        "notebook furtado/roubado"
+        "veículo estacionado"
       ],
       "crimes": [
         {
@@ -6792,7 +6823,7 @@
           "razoes": [
             "crime: Furto",
             "fuga: veículo",
-            "MO: furto de mochila, veículo estacionado, notebook furtado/roubado",
+            "MO: veículo estacionado, notebook furtado/roubado, furto de mochila",
             "objeto: Notebook"
           ]
         }
@@ -6948,17 +6979,17 @@
         "26/05/2026"
       ],
       "bairros": [
-        "NOVA ESPERANÇA",
-        "Centro"
+        "Centro",
+        "NOVA ESPERANÇA"
       ],
       "objetos": [
         "Dinheiro",
         "Notebook"
       ],
       "mo_tags": [
+        "notebook furtado/roubado",
         "furto de mochila",
-        "veículo estacionado",
-        "notebook furtado/roubado"
+        "veículo estacionado"
       ],
       "crimes": [
         {
@@ -7002,8 +7033,8 @@
         "NOVA ESPERANÇA"
       ],
       "objetos": [
-        "Computador",
-        "Outro bem/objeto"
+        "Outro bem/objeto",
+        "Computador"
       ],
       "mo_tags": [],
       "crimes": [
@@ -7048,8 +7079,8 @@
         "Pioneiros"
       ],
       "objetos": [
-        "Bicicleta",
-        "Outro bem/objeto"
+        "Outro bem/objeto",
+        "Bicicleta"
       ],
       "mo_tags": [
         "bicicleta furtada"
@@ -7093,12 +7124,12 @@
         "08/06/2026"
       ],
       "bairros": [
-        "Dos Pioneiros",
-        "NAÇÕES"
+        "NAÇÕES",
+        "Dos Pioneiros"
       ],
       "objetos": [
-        "Dinheiro",
         "Cartão de crédito/débito",
+        "Dinheiro",
         "Relógio",
         "Outro bem/objeto"
       ],
@@ -7245,8 +7276,8 @@
         "Smartphone/Telefone celular"
       ],
       "mo_tags": [
-        "celular furtado/roubado",
-        "carteira furtada/roubada"
+        "carteira furtada/roubada",
+        "celular furtado/roubado"
       ],
       "crimes": [
         {
@@ -7293,8 +7324,8 @@
         "Bicicleta"
       ],
       "mo_tags": [
-        "bicicleta furtada",
         "furto de mochila",
+        "bicicleta furtada",
         "veículo estacionado"
       ],
       "crimes": [
@@ -7527,15 +7558,15 @@
         "Centro"
       ],
       "objetos": [
-        "Dinheiro",
-        "Smartphone/Telefone celular",
+        "Outra ferramenta",
         "Bebida alcoólica",
         "Bicicleta",
-        "Outra ferramenta"
+        "Smartphone/Telefone celular",
+        "Dinheiro"
       ],
       "mo_tags": [
-        "furto de bolsa",
-        "celular furtado/roubado"
+        "celular furtado/roubado",
+        "furto de bolsa"
       ],
       "crimes": [
         {
@@ -7582,8 +7613,8 @@
         "Outro bem/objeto"
       ],
       "mo_tags": [
-        "veículo estacionado",
-        "carteira furtada/roubada"
+        "carteira furtada/roubada",
+        "veículo estacionado"
       ],
       "crimes": [
         {
@@ -17954,6 +17985,26 @@
       "relato": "Relata que estava na casa do seu amigo e que levaram a scooter."
     },
     {
+      "numero": "BO-00600.2026.0044730",
+      "data": "12/10/2026",
+      "hora": "11:30",
+      "turno": "Manhã",
+      "local": "RUA 700, 489 - CENTRO",
+      "bairro": "CENTRO",
+      "tipo": "Furto",
+      "relato": "Compareci ao local para trabalhar e estacionei minha scooter no local destinado a motos. Ao descer, por\nvolta das 15h, para ir embora para casa, percebi que a scooter não estava mais no local onde havia\nestacionado. Acredito que tenha sido furtada durante o período em que estive trabalhando.\nADITAMENTO: 13/11/2026, às 13h16min, a comunicante MIYEL CAMILA comparece a esta Unidade Policial\npara aditar o Boletim de Ocorrência anteriormente registrado, a fim de complementar as informações\nprestadas, apresentando o número de série de sua scooter, bem como a respectiva nota fiscal, para\ninclusão nos registros e demais providências cabíveis. Nada mais relatou."
+    },
+    {
+      "numero": "BO-00600.2026.0044761",
+      "data": "12/10/2026",
+      "hora": "16:00",
+      "turno": "Tarde",
+      "local": "RUA CORUPÁ, 2222 - MUNICÍPIOS",
+      "bairro": "MUNICÍPIOS",
+      "tipo": "Furto",
+      "relato": "Estava na rua parada e foi pego por um rapaz claro por volta das 16 horas bicicleta gios branca com\ndetalhes rosa, foi pego aparentemente por um morador de rua Bicicleta nova com um mês de uso do meu\nfilho"
+    },
+    {
       "numero": "BO-00600.2026.0044800",
       "data": "12/10/2026",
       "hora": "20:30",
@@ -18004,6 +18055,16 @@
       "relato": "Relatamos que no dia 12/10/2026 às 21h23 efetuamos um abastecimento de gasolina no valor de R$\n100,00 no veiculo jeep compass preto placa OGD1F92, o condutor solicitou a comanda para pagamento na\nconveniência, ele efetuou compras na padaria fez o pagamento do produtos saiu da loja e evadiu-se do\nlocal sem efetuar o pagamento do abastecimento."
     },
     {
+      "numero": "BO-00600.2026.0045921",
+      "data": "12/10/2026",
+      "hora": "08:44",
+      "turno": "Manhã",
+      "local": "RUA GOIÁS, 258 - ESTADOS",
+      "bairro": "ESTADOS",
+      "tipo": "Furto",
+      "relato": "Relato que, em cumprimento às ordens de serviço / notas de referência nº 37127634, 37127813, 37144380\ne 37171636, nossa equipe constatou, durante o período compreendido entre os dias 12 e 18 de outubro de\n2026, a ocorrência do furto de condutores elétricos pertencentes à concessionária distribuidora de energia\nCelesc, em diversos pontos distintos do município de Balneário Camboriú/SC, abrangendo especificamente\nos bairros Estados e Centro.\nEsclareço que, após a realização de vistorias técnicas nos locais afetados, verificou-se o furto total de\naproximadamente 150 metros de cabos e condutores elétricos, o que comprometeu severamente a\ninfraestrutura da rede de distribuição de energia local e o fornecimento aos consumidores."
+    },
+    {
       "numero": "BO-00600.2026.0045968",
       "data": "12/10/2026",
       "hora": "23:00",
@@ -18012,6 +18073,66 @@
       "bairro": "CENTRO",
       "tipo": "Furto",
       "relato": "Estava no calçadão passado logo dei falta do celular que estava no bolso da bermuda Logo depois fui\nprocurar ajuda na guarda municipal mais ninguém me ajudou foram até muito agressivo comigo nao me\ntrataram bem eu só pedi ajuda porque foi ao lado de um comércio de vendas de caipirinhas lado da central\nlanches"
+    },
+    {
+      "numero": "BOCOP-02317.2026.0004131",
+      "data": "12/10/2026",
+      "hora": "00:20",
+      "turno": "Madrugada",
+      "local": "Rua 2700, S/N - Centro",
+      "bairro": "Centro",
+      "tipo": "Roubo",
+      "relato": "Relata que estava em frente ao prédio Melbourne Residence, quando um masculino pardo, magro, de\nmoletom preto e capuz, com uma bicicleta de cor vermelha anúncio assalto, levando seu Celular Iphone 14."
+    },
+    {
+      "numero": "BOCOP-02317.2026.0004133",
+      "data": "12/10/2026",
+      "hora": "02:30",
+      "turno": "Madrugada",
+      "local": "Rua Guanabara, S/N - Estados",
+      "bairro": "Estados",
+      "tipo": "RouboAmeaça",
+      "relato": "Que estava saindo de uma festa com sua amiga Yasmin e ao virar a esquina da Rua Rio Grande do Sul foi\nabordada por dois homens pedindo dinheiro, um portando um facão, seguiram reto e o do facão seguiu,\nameaçou elas, pegou a carteira e o celular, devolveu a carteira e foi embora com o celular."
+    },
+    {
+      "numero": "BO-00549.2026.0009581",
+      "data": "13/10/2026",
+      "hora": "14:30",
+      "turno": "Tarde",
+      "local": "Avenida Alvim Bauer, - Centro",
+      "bairro": "Centro",
+      "tipo": "Furto",
+      "relato": "Relata o comunicante EDSON MORAES DE CARVALHO que deixou seu veículo VW GOL CLI (LXP0894)\ndevidamente estacionado no local mencionado, tendo esquecido as chaves no interior do automóvel.\nInforma que, ao retornar para buscá-lo, constatou que o veículo havia sido subtraído. Sem mais a relatar."
+    },
+    {
+      "numero": "BO-00549.2026.0009596",
+      "data": "13/10/2026",
+      "hora": "16:00",
+      "turno": "Tarde",
+      "local": "Avenida Santa Catarina, 1 - Dos Estados",
+      "bairro": "Dos Estados",
+      "tipo": "Furto",
+      "relato": "O comunicante, MARIO JANNPIEERR BRITO PATARROYO, informa que chegou à praça pública localizada\nem frente ao Balneário Shopping, onde deixou sua scooter estacionada por volta das 16h00. Relata que, ao\nretornar ao local, aproximadamente às 23h00, constatou que a scooter havia sido subtraída. Nada mais\nrelatou."
+    },
+    {
+      "numero": "BOCOP-02317.2026.0004148",
+      "data": "13/10/2026",
+      "hora": "00:01",
+      "turno": "Madrugada",
+      "local": "Rua 100, 145 - Centro",
+      "bairro": "Centro",
+      "tipo": "Furto",
+      "relato": "Relata que sua Scooter, cor preta, (marca e modelo indefinido) foi subtraída de dentro do restaurante onde\nestava estacionada. Afirma que trabalha no referido restaurante e que o bem foi levado durante o furto\nocorrido no local. Não sabe informar número de chassi até o momento."
+    },
+    {
+      "numero": "BOCOP-02317.2026.0004158",
+      "data": "13/10/2026",
+      "hora": "22:17",
+      "turno": "Noite",
+      "local": "3ª Avenida, S/N - Centro",
+      "bairro": "Centro",
+      "tipo": "Furto",
+      "relato": "Que deixou sua scooter estacionada e estava em aula, que ao descer sua scooter nao estava mais."
     },
     {
       "numero": "BO-00549.2026.0008210",
