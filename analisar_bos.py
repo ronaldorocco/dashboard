@@ -26,6 +26,9 @@ def _norm_bairro(s):
     if not s: return ""
     peq = {'de', 'da', 'do', 'das', 'dos', 'e'}
     pal = s.lower().split(' ')
+    # "Dos Estados" / "Das Nações" / "Da Barra" -> mesmo bairro sem o artigo inicial
+    if len(pal) > 1 and pal[0] in peq:
+        pal = pal[1:]
     return ' '.join(p if (i and p in peq) else p.capitalize() for i, p in enumerate(pal))
 
 
@@ -724,6 +727,7 @@ def main():
     for i, pdf in enumerate(pdfs):
         nome = pdf.name
         if nome in cache and "autores" in cache[nome]:
+            cache[nome]["bairro"] = _norm_bairro(cache[nome].get("bairro", ""))
             bos.append(cache[nome])
         else:
             print(f"  [{i+1}/{len(pdfs)}] Processando: {nome}", end="\r")
