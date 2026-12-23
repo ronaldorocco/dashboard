@@ -13,12 +13,22 @@ from datetime import datetime, timedelta
 import pdfplumber
 
 # ── Configurações ──────────────────────────────────────────────────────────────
-PASTA_BOS   = r"C:\Users\rebar\Downloads\B.O. Furtos"
-SAIDA_HTML  = r"C:\Users\rebar\Downloads\Secretario\inteligencia_criminal.html"
-CACHE_JSON  = r"C:\Users\rebar\Downloads\Secretario\bos_cache.json"
-GRUPOS_JSON = r"C:\Users\rebar\Downloads\Secretario\bos_grupos.json"
+BASE_DIR    = os.path.dirname(os.path.abspath(__file__))
+PASTA_BOS   = os.path.join(BASE_DIR, "B.O. Furtos")
+SAIDA_HTML  = os.path.join(BASE_DIR, "inteligencia_criminal.html")
+CACHE_JSON  = os.path.join(BASE_DIR, "bos_cache.json")
+GRUPOS_JSON = os.path.join(BASE_DIR, "bos_grupos.json")
 
 # ── Extração de texto ──────────────────────────────────────────────────────────
+def _norm_bairro(s):
+    """Padroniza o nome do bairro (CENTRO / Centro / centro -> Centro)."""
+    s = re.sub(r'\s+', ' ', (s or '')).strip()
+    if not s: return ""
+    peq = {'de', 'da', 'do', 'das', 'dos', 'e'}
+    pal = s.lower().split(' ')
+    return ' '.join(p if (i and p in peq) else p.capitalize() for i, p in enumerate(pal))
+
+
 def extrair_texto(caminho):
     try:
         with pdfplumber.open(caminho) as pdf:
@@ -138,7 +148,7 @@ def parse_bo(caminho):
 
     # Bairro (extrai do endereço "Rua X, N - Bairro")
     m = re.search(r'- ([A-ZÁÉÍÓÚÃÕÇa-záéíóúãõç][^\n\-]+?)\s*\n\d{5}', texto)
-    if m: bo["bairro"] = m.group(1).strip()
+    if m: bo["bairro"] = _norm_bairro(m.group(1))
 
     # Tipo de crime
     m = re.search(r'Fatos Comunicados\s*\n(.+?)\n', texto)
