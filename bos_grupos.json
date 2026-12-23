@@ -1,5 +1,5 @@
 {
-  "gerado_em": "21/12/2026 09:42",
+  "gerado_em": "23/12/2026 10:52",
   "total_bos": 1277,
   "total_grupos": 60,
   "total_vinculados": 437,
@@ -101,34 +101,34 @@
         "31/08/2026"
       ],
       "bairros": [
-        "Centro",
-        "MUNICÍPIOS",
-        "Nações",
-        "NAÇÕES",
-        "Pioneiros",
-        "CENTRO",
-        "Vila Real",
-        "Dos Estados",
-        "Da Barra",
         "Das Nações",
+        "Centro",
         "VILA REAL",
         "PIONEIROS",
-        "Barra",
-        "ESTADOS"
+        "CENTRO",
+        "Pioneiros",
+        "Da Barra",
+        "Nações",
+        "NAÇÕES",
+        "Dos Estados",
+        "ESTADOS",
+        "Vila Real",
+        "MUNICÍPIOS",
+        "Barra"
       ],
       "objetos": [
-        "Notebook",
-        "Capacete",
-        "Dinheiro",
-        "Motor de veículo",
-        "Smartphone/Telefone celular"
+        "Chip de celular",
+        "Outra ferramenta",
+        "Smartphone/Telefone celular",
+        "Outro bem/objeto",
+        "Botijão de gás"
       ],
       "mo_tags": [
-        "arrombamento",
-        "solicitou PIX",
-        "golpe/estelionato",
-        "furto de mochila",
+        "celular furtado/roubado",
         "veículo estacionado",
+        "furto de bolsa",
+        "golpe/estelionato",
+        "capacete (não identificado)",
         "bicicleta furtada"
       ],
       "crimes": [
@@ -445,7 +445,7 @@
           "razoes": [
             "crime: Furto",
             "fuga: bicicleta",
-            "MO: arrombamento, bicicleta furtada",
+            "MO: bicicleta furtada, arrombamento",
             "objeto: Bicicleta"
           ]
         },
@@ -767,7 +767,7 @@
           "razoes": [
             "crime: Furto",
             "fuga: bicicleta",
-            "MO: arrombamento, bicicleta furtada",
+            "MO: bicicleta furtada, arrombamento",
             "objeto: Bicicleta"
           ]
         },
@@ -838,7 +838,7 @@
             "crime: Furto",
             "1 suspeito(s)",
             "fuga: bicicleta",
-            "MO: arrombamento, bicicleta furtada"
+            "MO: bicicleta furtada, arrombamento"
           ]
         },
         {
@@ -879,7 +879,7 @@
           "razoes": [
             "crime: Furto",
             "fuga: bicicleta",
-            "MO: arrombamento, bicicleta furtada",
+            "MO: bicicleta furtada, arrombamento",
             "objeto: Bicicleta"
           ]
         },
@@ -894,7 +894,7 @@
             "crime: Furto",
             "1 suspeito(s)",
             "fuga: bicicleta",
-            "MO: arrombamento, bicicleta furtada"
+            "MO: bicicleta furtada, arrombamento"
           ]
         },
         {
@@ -1342,7 +1342,7 @@
             "crime: Furto",
             "1 suspeito(s)",
             "fuga: bicicleta",
-            "MO: arrombamento, bicicleta furtada"
+            "MO: bicicleta furtada, arrombamento"
           ]
         },
         {
@@ -1652,36 +1652,36 @@
         "31/05/2026"
       ],
       "bairros": [
-        "Centro",
-        "MUNICÍPIOS",
-        "Dos Municípios",
-        "NOVA ESPERANÇA",
-        "CENTRO",
-        "Municípios",
-        "Vila Real",
-        "Estados",
-        "Nova Esperança",
-        "Dos Estados",
-        "Ariribá",
-        "SÃO JUDAS TADEU",
-        "Região das Praias",
         "Das Nações",
+        "Centro",
+        "Estados",
+        "Região das Praias",
+        "SÃO JUDAS TADEU",
         "Da Praia dos Amores",
-        "ESTADOS"
+        "Ariribá",
+        "CENTRO",
+        "Dos Municípios",
+        "Nova Esperança",
+        "Municípios",
+        "Dos Estados",
+        "ESTADOS",
+        "NOVA ESPERANÇA",
+        "MUNICÍPIOS",
+        "Vila Real"
       ],
       "objetos": [
+        "Smartphone/Telefone celular",
+        "Carteira de Documentos",
+        "Aparelho de som automotivo",
         "Outra joia/bijuteria",
-        "Relógio",
-        "Cartão de crédito/débito",
-        "Bolsa",
-        "Patinete"
+        "Outra ferramenta"
       ],
       "mo_tags": [
-        "solicitou PIX",
-        "veículo estacionado",
-        "furto de mochila",
-        "bicicleta furtada",
+        "celular furtado/roubado",
         "carteira furtada/roubada",
+        "veículo estacionado",
+        "furto de bolsa",
+        "bicicleta furtada",
         "notebook furtado/roubado"
       ],
       "crimes": [
@@ -2395,34 +2395,34 @@
         "28/06/2026"
       ],
       "bairros": [
+        "Das Nações",
         "Centro",
+        "VILA REAL",
         "Dos Municípios",
-        "Nações",
         "Pioneiros",
         "CENTRO",
-        "Vila Real",
-        "Nova Esperança",
-        "Dos Estados",
         "Da Barra",
-        "Das Nações",
-        "VILA REAL",
-        "Barra",
-        "NOVA ESPERANÇA"
+        "Nova Esperança",
+        "Nações",
+        "Vila Real",
+        "Dos Estados",
+        "NOVA ESPERANÇA",
+        "Barra"
       ],
       "objetos": [
-        "Dinheiro",
-        "Televisor",
+        "Placa de veículo",
         "Outro bem/objeto",
         "Calçado",
-        "Placa de veículo"
+        "Dinheiro",
+        "Televisor"
       ],
       "mo_tags": [
-        "solicitou PIX",
-        "furto de mochila",
+        "celular furtado/roubado",
         "veículo estacionado",
-        "bicicleta furtada",
         "encapuzado",
-        "celular furtado/roubado"
+        "bicicleta furtada",
+        "solicitou PIX",
+        "furto de mochila"
       ],
       "crimes": [
         {
@@ -3210,31 +3210,31 @@
         "31/05/2026"
       ],
       "bairros": [
+        "SÃO JUDAS TADEU",
         "Centro",
-        "Dos Municípios",
+        "Da Barra",
+        "Nova Esperança",
+        "Nações",
         "Municípios",
         "Vila Real",
-        "Nova Esperança",
         "Dos Estados",
-        "Da Barra",
-        "SÃO JUDAS TADEU",
-        "Nações",
-        "NOVA ESPERANÇA"
+        "NOVA ESPERANÇA",
+        "Dos Municípios"
       ],
       "objetos": [
-        "Notebook",
-        "Carteira de Documentos",
         "Relógio",
-        "Dinheiro",
-        "Smartphone/Telefone celular"
+        "Smartphone/Telefone celular",
+        "Outro bem/objeto",
+        "Outro aparelho eletroeletrônico",
+        "Notebook"
       ],
       "mo_tags": [
-        "golpe/estelionato",
-        "solicitou PIX",
-        "furto de mochila",
-        "expressão 'perdeu'",
+        "celular furtado/roubado",
         "carteira furtada/roubada",
-        "bicicleta furtada"
+        "expressão 'perdeu'",
+        "furto de bolsa",
+        "anúncio verbal",
+        "golpe/estelionato"
       ],
       "crimes": [
         {
@@ -3584,17 +3584,17 @@
         "CENTRO"
       ],
       "objetos": [
-        "Outra ferramenta",
-        "Outro bem/objeto",
         "Carteira de Documentos",
+        "Outro bem/objeto",
+        "Outra ferramenta",
         "Smartphone/Telefone celular"
       ],
       "mo_tags": [
+        "celular furtado/roubado",
+        "carteira furtada/roubada",
         "golpe/estelionato",
         "furto de mochila",
-        "carteira furtada/roubada",
-        "quebra de vidro",
-        "celular furtado/roubado"
+        "quebra de vidro"
       ],
       "crimes": [
         {
@@ -3844,27 +3844,27 @@
         "27/05/2026"
       ],
       "bairros": [
-        "MUNICÍPIOS",
-        "CENTRO",
-        "ARIRIBÁ",
-        "Região das Praias",
         "PIONEIROS",
+        "CENTRO",
         "Nações",
+        "ESTADOS",
         "NOVA ESPERANÇA",
-        "ESTADOS"
+        "MUNICÍPIOS",
+        "ARIRIBÁ",
+        "Região das Praias"
       ],
       "objetos": [
-        "Notebook",
         "Gênero alimentício",
-        "Carteira de Documentos",
-        "Dinheiro",
-        "Smartphone/Telefone celular"
+        "Outra ferramenta",
+        "Smartphone/Telefone celular",
+        "Outro bem/objeto",
+        "Outro aparelho eletroeletrônico"
       ],
       "mo_tags": [
         "furto de mochila",
+        "furto de bolsa",
         "celular furtado/roubado",
-        "notebook furtado/roubado",
-        "furto de bolsa"
+        "notebook furtado/roubado"
       ],
       "crimes": [
         {
@@ -4100,24 +4100,24 @@
         "27/06/2026"
       ],
       "bairros": [
+        "CENTRO",
         "Centro",
-        "Dos Pioneiros",
-        "CENTRO"
+        "Dos Pioneiros"
       ],
       "objetos": [
         "Computador",
-        "Carteira de Documentos",
-        "Dinheiro",
         "Smartphone/Telefone celular",
+        "Chave",
+        "Carteira de Documentos",
         "Cartão de crédito/débito"
       ],
       "mo_tags": [
-        "furto de mochila",
-        "bicicleta furtada",
-        "carteira furtada/roubada",
-        "notebook furtado/roubado",
         "celular furtado/roubado",
-        "furto de bolsa"
+        "carteira furtada/roubada",
+        "furto de bolsa",
+        "bicicleta furtada",
+        "notebook furtado/roubado",
+        "furto de mochila"
       ],
       "crimes": [
         {
@@ -4140,7 +4140,7 @@
             "crime: Furto",
             "1 suspeito(s)",
             "MO: carteira furtada/roubada",
-            "objeto: Dinheiro, Cartão de crédito/débito"
+            "objeto: Carteira de Documentos, Dinheiro"
           ]
         },
         {
@@ -4180,7 +4180,7 @@
           "razoes": [
             "crime: Furto",
             "1 suspeito(s)",
-            "MO: celular furtado/roubado, furto de bolsa, carteira furtada/roubada",
+            "MO: carteira furtada/roubada, celular furtado/roubado, furto de bolsa",
             "bairro: Centro"
           ]
         },
@@ -4194,7 +4194,7 @@
           "razoes": [
             "crime: Furto",
             "1 suspeito(s)",
-            "MO: celular furtado/roubado, carteira furtada/roubada"
+            "MO: carteira furtada/roubada, celular furtado/roubado"
           ]
         },
         {
@@ -4274,12 +4274,12 @@
         "28/08/2026"
       ],
       "bairros": [
-        "Dos Municípios",
-        "ILHOTA",
         "CENTRO",
         "Ariribá",
+        "Ilhota",
         "ESTADOS",
-        "Ilhota"
+        "ILHOTA",
+        "Dos Municípios"
       ],
       "objetos": [
         "Smartphone/Telefone celular"
@@ -4429,22 +4429,22 @@
         "31/08/2026"
       ],
       "bairros": [
-        "Centro",
-        "CENTRO",
         "Municípios",
+        "CENTRO",
+        "Centro",
         "Cartão Nacional de Saúde"
       ],
       "objetos": [
+        "Botijão de gás",
         "Chip de celular",
         "Bicicleta",
-        "Smartphone/Telefone celular",
-        "Botijão de gás"
+        "Smartphone/Telefone celular"
       ],
       "mo_tags": [
         "furto de mochila",
         "celular furtado/roubado",
-        "furto de bolsa",
-        "bicicleta furtada"
+        "bicicleta furtada",
+        "furto de bolsa"
       ],
       "crimes": [
         {
@@ -5460,21 +5460,21 @@
         "27/07/2026"
       ],
       "bairros": [
-        "Centro",
         "Ariribá",
+        "Centro",
         "Das Nações"
       ],
       "objetos": [
-        "Computador",
-        "Notebook",
         "Relógio",
-        "Dinheiro",
-        "Outro bem/objeto"
+        "Computador",
+        "Anel",
+        "Outro bem/objeto",
+        "Notebook"
       ],
       "mo_tags": [
+        "vítima dormia",
         "joias furtadas",
         "furto de mochila",
-        "vítima dormia",
         "notebook furtado/roubado"
       ],
       "crimes": [
@@ -5627,10 +5627,10 @@
         "NOVA ESPERANÇA"
       ],
       "objetos": [
-        "Bolsa",
-        "Roupa",
         "Outro bem/objeto",
-        "Cigarro"
+        "Cigarro",
+        "Bolsa",
+        "Roupa"
       ],
       "mo_tags": [],
       "crimes": [
@@ -5958,8 +5958,8 @@
         "Smartphone/Telefone celular"
       ],
       "mo_tags": [
-        "celular furtado/roubado",
-        "carteira furtada/roubada"
+        "carteira furtada/roubada",
+        "celular furtado/roubado"
       ],
       "crimes": [
         {
@@ -6201,18 +6201,18 @@
         "15/09/2026"
       ],
       "bairros": [
-        "Nova Esperança",
+        "Municípios",
         "Centro",
-        "Municípios"
+        "Nova Esperança"
       ],
       "objetos": [
         "Bolsa",
         "Smartphone/Telefone celular"
       ],
       "mo_tags": [
-        "furto de mochila",
         "celular furtado/roubado",
-        "bicicleta furtada"
+        "bicicleta furtada",
+        "furto de mochila"
       ],
       "crimes": [
         {
@@ -6489,8 +6489,8 @@
         "Outro bem/objeto"
       ],
       "mo_tags": [
-        "expressão 'perdeu'",
-        "furto de mochila"
+        "furto de mochila",
+        "expressão 'perdeu'"
       ],
       "crimes": [
         {
@@ -6632,8 +6632,8 @@
       ],
       "mo_tags": [
         "furto de mochila",
-        "veículo estacionado",
-        "celular furtado/roubado"
+        "celular furtado/roubado",
+        "veículo estacionado"
       ],
       "crimes": [
         {
@@ -6725,8 +6725,8 @@
         "PRAIA DO ESTALEIRO"
       ],
       "objetos": [
-        "Notebook",
-        "Outro bem/objeto"
+        "Outro bem/objeto",
+        "Notebook"
       ],
       "mo_tags": [
         "veículo estacionado",
@@ -6775,8 +6775,8 @@
         "São Judas Tadeu"
       ],
       "objetos": [
-        "Outra ferramenta",
         "Outro bem/objeto",
+        "Outra ferramenta",
         "Televisor"
       ],
       "mo_tags": [
@@ -6821,8 +6821,8 @@
         "30/07/2026"
       ],
       "bairros": [
-        "NAÇÕES",
-        "CENTRO"
+        "CENTRO",
+        "NAÇÕES"
       ],
       "objetos": [
         "Outro bem/objeto",
@@ -6967,8 +6967,8 @@
         "Barra"
       ],
       "objetos": [
-        "Outra ferramenta",
-        "Outro bem/objeto"
+        "Outro bem/objeto",
+        "Outra ferramenta"
       ],
       "mo_tags": [],
       "crimes": [
@@ -7010,12 +7010,12 @@
         "26/05/2026"
       ],
       "bairros": [
-        "Centro",
-        "NOVA ESPERANÇA"
+        "NOVA ESPERANÇA",
+        "Centro"
       ],
       "objetos": [
-        "Notebook",
-        "Dinheiro"
+        "Dinheiro",
+        "Notebook"
       ],
       "mo_tags": [
         "veículo estacionado",
@@ -7064,8 +7064,8 @@
         "NOVA ESPERANÇA"
       ],
       "objetos": [
-        "Computador",
-        "Outro bem/objeto"
+        "Outro bem/objeto",
+        "Computador"
       ],
       "mo_tags": [],
       "crimes": [
@@ -7155,14 +7155,14 @@
         "08/06/2026"
       ],
       "bairros": [
-        "NAÇÕES",
-        "Dos Pioneiros"
+        "Dos Pioneiros",
+        "NAÇÕES"
       ],
       "objetos": [
+        "Relógio",
         "Outro bem/objeto",
         "Dinheiro",
-        "Cartão de crédito/débito",
-        "Relógio"
+        "Cartão de crédito/débito"
       ],
       "mo_tags": [
         "furto de mochila"
@@ -7307,8 +7307,8 @@
         "Smartphone/Telefone celular"
       ],
       "mo_tags": [
-        "celular furtado/roubado",
-        "carteira furtada/roubada"
+        "carteira furtada/roubada",
+        "celular furtado/roubado"
       ],
       "crimes": [
         {
@@ -7356,8 +7356,8 @@
       ],
       "mo_tags": [
         "veículo estacionado",
-        "furto de mochila",
-        "bicicleta furtada"
+        "bicicleta furtada",
+        "furto de mochila"
       ],
       "crimes": [
         {
@@ -7589,11 +7589,11 @@
         "Centro"
       ],
       "objetos": [
-        "Bebida alcoólica",
-        "Dinheiro",
+        "Outra ferramenta",
         "Smartphone/Telefone celular",
         "Bicicleta",
-        "Outra ferramenta"
+        "Bebida alcoólica",
+        "Dinheiro"
       ],
       "mo_tags": [
         "celular furtado/roubado",
@@ -7644,8 +7644,8 @@
         "Outro bem/objeto"
       ],
       "mo_tags": [
-        "veículo estacionado",
-        "carteira furtada/roubada"
+        "carteira furtada/roubada",
+        "veículo estacionado"
       ],
       "crimes": [
         {
